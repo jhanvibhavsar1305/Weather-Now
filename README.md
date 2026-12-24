@@ -30,10 +30,6 @@ Open the local URL displayed in the terminal.
 npm run build
 ```
 
-## Screenshot
-
-<!-- Add a real phone-size screenshot here, for example: ![WeatherNow](screenshots/weather.png) -->
-
 ## Course
 
 420-A07-TV — iOS Mobile Application 1
@@ -42,6 +38,4 @@ npm run build
 
 - https://react.dev/
 - https://vite.dev/
-- https://open-meteo.com/
-
-ChatGPT assisted with README preparation and deployment guidance.
+- https://open-meteo.com/s
